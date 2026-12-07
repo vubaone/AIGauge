@@ -23,6 +23,11 @@ Bonus trick: Claude has a `refresh` action that fires a tiny "ping" to *start* i
 
 ## Usage
 
+### Windows
+
+The Windows app shows remaining Claude, Codex, and Mistral quota in the system
+tray or in a small floating bar. See [Windows setup and build](windows/README.md).
+
 ### GUI
 
 Click the tray gauge → menu shows each enabled provider's current usage. When Claude or Codex has available limit resets, it also shows how many remain and when they expire. Resets are redeemed in the provider's own app.

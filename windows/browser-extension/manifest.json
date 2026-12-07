@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "AIGauge Browser Companion",
+  "version": "1.1.1",
+  "description": "Reads Claude and Mistral quota in your browser and shares quota figures with the local AIGauge app.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA65Y9SGPNq28t9LlEvG2CgFGoABJdeiStZogpxzEPlevyehBiYv1gm6y53riXlhPvDAxWTdds+RHUKrRzvW41j0sbHApBvOKEoh6sShBU9B7IA9b2pNOPiRgqWjBL3XU1lIO0gZGbX1MNDidD5xWC1wO2C0QyYDeA5vCCbVAnMpkOyw+GpAfDCxpu3p22eXkxuy3602wDQXp4z/2dAjNGQSASy76n4jACC1YVG/WOhtdpMjmiBvjiefHw6Xja9q+bl0SeeacAUs23c46YUy44m1ZLq3Am1VoyGUDO2rUQgLo3E0jEqLun0ET8u1of8IQLMivTe+C4o9M94Mcc3cCscQIDAQAB",
+  "permissions": ["alarms", "nativeMessaging", "scripting", "storage"],
+  "host_permissions": ["https://claude.ai/*", "https://admin.mistral.ai/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Refresh AIGauge quota" }
+}

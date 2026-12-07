@@ -28,6 +28,8 @@ release/
 *.dSYM.zip
 *.dmg
 *.zip
+/windows/**/bin/
+/windows/**/obj/
 
 # Local runtime data, logs, and generated files
 *.log
